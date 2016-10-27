@@ -1,0 +1,1 @@
+The parameter space that was used to build the lookup tables (LUTs) was  carefully designed so that it behaves linearly between the data points (i.e. for accurate interpolation) but also so that it has as few data points as possible, i.e. for a fast and lightweight solution.
