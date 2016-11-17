@@ -2,7 +2,7 @@ The Earth’s orbit around the Sun is elliptical. Solar irradiance onto the Eart
 
 This *could* be addressed in the same way as for other LUT input variables (i.e. define a parameter set and include them in the permutations used to create a LUT). We have adopted a different approach (described below). It significantly reduces the overall size of each LUT.
 
-Earth-Sun distance is a well-defined function of day-of-year (Chander et al. 2009). Three of the 6S outputs used to for atmospheric correction (link) depend on this distance, i.e.
+Earth-Sun distance is a well-defined function of day-of-year [Chander et al. 2009](http://www.sciencedirect.com/science/article/pii/S0034425709000169). Three of the 6S outputs used to for atmospheric correction (link) depend on this distance, i.e.
 * direct solar irradiance (Edir)
 * diffuse solar irradiance (Edif)
 * path radiance (Lp). 
