@@ -23,7 +23,7 @@ The figure below displays basic statistics for all the normalized values in one 
 
 We ran 6S for all permutations of the input variables in the table below (i.e. just over 100,000 runs in total). These inputs encompass the expected parameter space.
 
-[Table]
+![](https://github.com/samsammurphy/atmcorr/blob/master/table_elliptical_correction.png)
 
 ### Summary
 We use this harmonic to correct for the elliptical orbit of the Earth around the Sun, and the subsequent effect this has on Edir, Edif and Lp.
