@@ -17,8 +17,7 @@ This normalized value is important because it *is* the correction coefficient re
 
 The figure below displays basic statistics for all the normalized values in one graph, namely: mean (green dots), max (red lines), min (blue lines). A harmonic function (grey line) is fit to the mean values with the following parameter values: a = 0.03275, b = 18.992, c = 0.968047. 
 
-
-[Figure 1]
+![](https://github.com/samsammurphy/atmcorr/blob/master/harmonic_function.png)
 
 ### How this graph was made
 
