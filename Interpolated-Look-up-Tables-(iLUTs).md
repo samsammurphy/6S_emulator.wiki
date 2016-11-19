@@ -8,7 +8,9 @@ Radiative transfer code (e.g. 6S, MODTRAN) takes a long time to execute. It coul
 
 ### What is an iLUT?
 
-First, we start with a standard look-up table (LUT). This is a collection of input values passed to 6S (e.g. water vapour, ozone, etc.) and the corresponding output values that 6S returns (i.e. used for [atmospheric correction](https://github.com/samsammurphy/6S_LUT/blob/master/z/jupyter_notebooks/atmcorr_example_1.ipynb)). A LUT is a set of discrete inputs/outputs, the module that builds them is called 'LUT_build.py'. To handle real-world continuous inputs and outputs we interpolate the LUT, the module that does this is called 'LUT_interpolate.py'. It takes in the LUT and creates an interpolant using [piecewise linear interpolation](https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.LinearNDInterpolator.html).
+First, we start with a standard look-up table (LUT). This is a collection of input values passed to 6S (e.g. water vapour, ozone, etc.) and the corresponding output values that 6S returns (i.e. used for [atmospheric correction](https://github.com/samsammurphy/6S_LUT/blob/master/z/jupyter_notebooks/atmcorr_example_1.ipynb)). A LUT is a set of discrete inputs/outputs. To handle real-world continuous inputs and outputs we interpolate the LUT. It takes in the LUT and creates an interpolant using [piecewise linear interpolation](https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.LinearNDInterpolator.html).
+
+**Note** *Building an iLUT takes a long time (i.e. hours) but a) you only need to do it once and b) it will allow you to atmospherically correct images in seconds.*
 
 ### How to use an iLUT?
 
