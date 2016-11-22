@@ -10,7 +10,7 @@ To answer this question we have defined a set of parameter values that are as fa
 
 To inspect the performance of the LUT approach we have used the VSWIR (visible to short-wave infrared) wavebands of Landsat 8.
 
-We calculated the percentage difference between the true surface reflectance and the LUT estimate for a [wide range of conditions](link). Here is an example histogram plot.
+We calculated the percentage difference between the true surface reflectance and the LUT estimate for a [wide range of conditions](https://github.com/samsammurphy/6S_LUT/wiki/Validation-Conditions). Here is an example histogram plot.
 
 ![percentage difference histograms example](http://i.imgur.com/DDhKkms.png)
 
