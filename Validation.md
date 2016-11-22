@@ -4,7 +4,7 @@ The LUT approach to atmospheric correction defines a discrete parameter space an
   
 ### How do we know if the interpolation is reasonable?
 
-To answer this question we have defined a set of parameter values that are as far away as possible (i.e. in the middle) of the increments used to create the  atmospheric correction LUTs. The idea is that these mid-points are the 'most difficult' points for the iLUT to estimate.
+To answer this question we have defined a set of parameter values that are as far away as possible (i.e. in the middle) of the increments used to create the  atmospheric correction LUTs. The idea is that these mid-points are the 'most difficult' points for the interpolated LUT to estimate.
 
 ### Performance
 
