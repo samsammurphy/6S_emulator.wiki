@@ -1,14 +1,10 @@
-# The atmcorr project
+# 6S LUT Documentation
 
-This project came about because (1) lots of us need to get atmospheric correction done and (2) we think it should be free and open-source.
-
-The name *atmcorr* is not fixed in stone, please let me know what you think the project should be called?
+These wiki pages are the main source of information for the 6S_LUT repository. See the [readme](https://github.com/samsammurphy/6S_LUT/blob/master/README.md) for a general overview or the links on the right-hand sidebar for specific topics.
 
 ## Meet the team
 
-### You can be here! 
+add photos!
 
 
-## Commercial use
 
-If you would like to make money off of this project then have at it. Please do contribute back :+1: (e.g. comments, code, etc.)
