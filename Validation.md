@@ -26,4 +26,4 @@ We see that performance depends on waveband (same colors as before). The blue ba
 
 ### Final comments
 
-For many applications (e.g. NDVI) this level of accuracy is sufficient. In which case, using the LUT *as is* would be a great way to correct for atmospheric effects. However, you could easily design a new parameter space (i.e. see LUT_build.py) and this could result in improved performance for your specific goals. We would love it if you played/hacked with it.
+For many applications (e.g. NDVI) this level of accuracy is sufficient. In which case, using the LUT *as is* would be a great way to correct for atmospheric effects. However, you could easily design a new parameter space (i.e. see LUT_build.py) and this could improve performance for your specific goals (if required). We would love it if you played/hacked with it.
