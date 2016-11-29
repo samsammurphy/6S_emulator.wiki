@@ -17,13 +17,13 @@ This normalized value is important because it *is* the correction coefficient re
 
 The figure below displays basic statistics for all the normalized values in one graph, namely: mean (green dots), max (red lines), min (blue lines). A harmonic function (grey line) is fit to the mean values with the following parameter values: a = 0.03275, b = 18.992, c = 0.968047. 
 
-!['harmonic_function.png'](https://github.com/samsammurphy/atmcorr/blob/master/harmonic_function.png)
+!['harmonic_function.png'](http://i.imgur.com/ctfMHMI.png)
 
 ### How this graph was made
 
 We ran 6S for all permutations of the input variables in the table below (i.e. just over 100,000 runs in total). These inputs encompass the expected parameter space.
 
-!['table_elliptical_correction.png'](https://github.com/samsammurphy/atmcorr/blob/master/table_elliptical_correction.png)
+!['table_elliptical_correction.png'](http://i.imgur.com/4w2rnk9.png)
 
 ### Summary
 We use this harmonic to correct for the elliptical orbit of the Earth around the Sun, and the subsequent effect this has on Edir, Edif and Lp.
