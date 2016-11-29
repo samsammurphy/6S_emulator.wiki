@@ -5,7 +5,7 @@ This *could* be addressed in the same way as for other LUT input variables (i.e.
 Earth-Sun distance is a well-defined function of day-of-year [Chander et al. 2009](http://www.sciencedirect.com/science/article/pii/S0034425709000169). Three of the 6S outputs used to for atmospheric correction (link) depend on this distance, i.e.
 * direct solar irradiance (E<sub>dir</sub>)
 * diffuse solar irradiance (E<sub>dif</sub>)
-* path radiance (L<sub>p<sub>). 
+* path radiance (L<sub>p</sub>). 
 
 If we create time series by holding all input variables as constant except for day of year, we observe that a single 6S run at perihelion can be used to reliably model the three Earth-Sun distance dependent outputs for all other days of the year using a simple harmonic function.
 
