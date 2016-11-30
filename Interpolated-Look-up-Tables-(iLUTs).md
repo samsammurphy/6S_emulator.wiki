@@ -42,25 +42,28 @@ If you would like to a build a LUT from scratch here is the syntax:
 $ python3 LUT_build.py {satellite_sensor} {aerosol_profile} {view_zenith} {--test,--full,--validation}
 ```
 
-The options (at present) are:
+The options at present are:
 
 * {satellite_sensor} = LANDSAT_TM, LANDSAT_ETM, LANDSAT_OLI or ASTER
 
 * {aerosol_profile} = BB, CO, DE, MA, NO or UR
 
+BB = Biomass Burning <br>
+CO = Continental <br>
+DE = Desert <br>
+MA = Maritime <br>
+NO = No Aerosols <br>
+UR = Urban <br>
+
+..you can find a bit more info on which aerosol profile to pick [here](https://github.com/samsammurphy/6S_LUT/wiki/Aerosol-Models)
+
 * {view_zenith} = integer value for view zenith of sensor in degrees (typically = 0)
 
-* {--flags} = must pick one!
+* {--flag} = must pick one!
 
-..where:
-
-BB = BiomassBurning, CO = Continental, DE = Desert, MA = Maritime, NO = NoAerosols, UR = Urban
-
---full = Complete selection of input parameters. Outputs used in atmospheric correction. ***This might take several hours to execute***
-
---test = NOT for atmospheric correction, just for a 'quick' test
-
---validation = selects mid-points of 'full' parameter space for [validation](link).
+--full = Complete selection of input parameters. Outputs used in atmospheric correction. ***This might take several hours to execute***<br>
+--test = NOT for atmospheric correction, just for a 'quick' test<br>
+--validation = selects mid-points of 'full' parameter space for [validation](https://github.com/samsammurphy/6S_LUT/wiki/Validation).<br>
 
 ***EXAMPLE***: To create a lookup tabe not supplied here, e.g. for LANDSAT 8's OLI sensor using an urban aerosol model, you could run the following command:
 
