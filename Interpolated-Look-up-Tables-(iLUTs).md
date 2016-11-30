@@ -65,10 +65,10 @@ UR = Urban <br>
 --test = NOT for atmospheric correction, just for a 'quick' test<br>
 --validation = selects mid-points of 'full' parameter space for [validation](https://github.com/samsammurphy/6S_LUT/wiki/Validation).<br>
 
-***EXAMPLE***: To create a lookup tabe not supplied here, e.g. for LANDSAT 8's OLI sensor using an urban aerosol model, you could run the following command:
+***EXAMPLE***: To create a lookup tabe not supplied here, e.g. for LANDSAT 8's OLI sensor using a desert aerosol model, you could run the following command:
 
 ```
-$ python3 LUT_build.py LANDSAT_OLI UR 0 --test
+$ python3 LUT_build.py LANDSAT_OLI DE 0 --test
 ```
 
 ### Interpolating a LUT
