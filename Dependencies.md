@@ -20,4 +20,4 @@ The **Python Modules** are:
 
 My suggestion would be to install [Anaconda](https://docs.continuum.io/anaconda/install). This will install the conda package manager, which makes installing prerequisites a piece of cake, all of these packages come with Anaconda by default.
 
-**Coming soon!** Py6S itself will be available through the conda package manager. (Jan 2017)
+**Coming soon!** Py6S itself will be available through the conda package manager (announced Jan 2017)
