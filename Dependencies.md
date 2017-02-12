@@ -2,10 +2,10 @@ This repository is built on Py6S and therefore has the same [dependencies](http:
 
 The **executables** required are:
 
-Python 3.x
-6S v1.1 (installation instructions [here](http://py6s.readthedocs.io/en/latest/installation.html).)
+* Python 3.x
+* 6S v1.1 
 
-(i.e. 6S is the radiative transfer code used to model the atmosphere)
+Installation instructions [here](http://py6s.readthedocs.io/en/latest/installation.html)
 
 The **Python Modules** are:
 
@@ -18,6 +18,6 @@ The **Python Modules** are:
 * pandas (optional: only required for importing AERONET data)
 * ipython (recommended)
 
-My suggestion would be to install [Anaconda](https://docs.continuum.io/anaconda/install). This will install the conda package manager, which makes installing prerequisites a piece of cake.
+My suggestion would be to install [Anaconda](https://docs.continuum.io/anaconda/install). This will install the conda package manager, which makes installing prerequisites a piece of cake, all of these packages come with Anaconda by default.
 
 **Coming soon!** Py6S itself will be available through the conda package manager according to [Robin Wilson](https://github.com/robintw)
