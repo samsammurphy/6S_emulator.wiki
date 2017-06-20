@@ -1,5 +1,3 @@
-This repository is built on Py6S and therefore has the same [dependencies](http://py6s.readthedocs.io/en/latest/installation.html).
-
 The **executables** required are:
 
 * Python 3.x
