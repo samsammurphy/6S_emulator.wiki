@@ -5,7 +5,7 @@ The **executables** required are:
 * Python 3.x
 * 6S v1.1 
 
-Installation instructions [here](http://py6s.readthedocs.io/en/latest/installation.html)
+Installation instructions [here](http://py6s.readthedocs.io/en/latest/installation.html#alternative-manual-installation)
 
 The **Python Modules** are:
 
